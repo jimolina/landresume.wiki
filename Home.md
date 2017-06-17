@@ -6,26 +6,28 @@ I'll updating these page in the future time. For now, here are some print screen
 ![Home](http://josemolinaresume.com/jmtemplates/landresume/home.png)
 
 ## About Me
-![Home](http://josemolinaresume.com/jmtemplates/landresume/aboutme.png)
+![About Me](http://josemolinaresume.com/jmtemplates/landresume/aboutme.png)
 
 ## Resume
-![Home](http://josemolinaresume.com/jmtemplates/landresume/resume.png)
+![Resume](http://josemolinaresume.com/jmtemplates/landresume/resume.png)
 
 ## My Skills
-![Home](http://josemolinaresume.com/jmtemplates/landresume/myskills.png)
+![My Skills](http://josemolinaresume.com/jmtemplates/landresume/myskills.png)
 
 ## Portfolio
-![Home](http://josemolinaresume.com/jmtemplates/landresume/portfolio.png)
+![Portfolio](http://josemolinaresume.com/jmtemplates/landresume/portfolio.png)
 
 ### Portfolio Detail
-![Home](http://josemolinaresume.com/jmtemplates/landresume/portfolio-detail.png)
+![Portfolio Detail](http://josemolinaresume.com/jmtemplates/landresume/portfolio-detail.png)
 
 ## Contact
-![Home](http://josemolinaresume.com/jmtemplates/landresume/contact.png)
+![Contact](http://josemolinaresume.com/jmtemplates/landresume/contact.png)
 
+## Plug-in jm-social-media-font-awesome
+![Plugin](http://josemolinaresume.com/jmtemplates/landresume/jm-social-media-font-awesome.png)
 
-
-
+## Admin Page
+![Admin Page](http://josemolinaresume.com/jmtemplates/landresume/admin-page.png)
 
 
 
